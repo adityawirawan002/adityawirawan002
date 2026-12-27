@@ -1,6 +1,6 @@
 # Aditya Wirawan (`@adityawirawan002`)
 
-Building **zero-dependency, non-custodial DeFi, Prediction Market & AI-Agent developer infrastructure** — **10 Cloudflare Workers**, **4 npm packages (`3,189+` weekly downloads)**, **8 Root JSON-RPC 2.0 MCP Servers (54 live tools)** including **6 Official MCP Registry servers**, **12 live RSS 2.0 & JSON Feed 1.1 syndication feeds (380 live items)**, TypeScript & Python AI-agent toolpacks (**15 live tools**, incl. AutoGen adapter), embeddable Web Components, real-time quant radars, **6 GitHub Pages Interactive Playgrounds**, **7 Hugging Face Static Spaces + 1 live Open Dataset (`66` downloads)**, browser extensions, and **55/55 Open VSX IDE extensions (`21,826+` downloads)** — verified across **268/268 sitemap URLs** (**100%** canonical + OG/Twitter Card parity) and **`66/66 OK`** automated checks.
+Building **zero-dependency, non-custodial DeFi, Prediction Market & AI-Agent developer infrastructure** — **10 Cloudflare Workers**, **4 npm packages (`3,189+` weekly downloads)**, **8 Root JSON-RPC 2.0 MCP Servers (54 live tools)** including **6 Official MCP Registry servers**, **12 live RSS 2.0 & JSON Feed 1.1 syndication feeds (380 live items)**, TypeScript & Python AI-agent toolpacks (**15 live tools**, incl. AutoGen adapter), embeddable Web Components, real-time quant radars, **6 GitHub Pages Interactive Playgrounds**, **7 Hugging Face Static Spaces + 1 live Open Dataset (`66` downloads)**, browser extensions, and **55/55 Open VSX IDE extensions (`21,826+` downloads)** — verified across **268/268 sitemap URLs** (**100%** canonical + OG/Twitter Card parity) and **`67/67 OK`** automated checks.
 
 Zero custody · Zero KYC · Open Source (MIT).
 
@@ -85,9 +85,9 @@ npx @moni73/swap-widget@1.1.0
 ## Live Public Surfaces: 6 GitHub Pages Playgrounds, 7 Hugging Face Spaces + Open Dataset
 
 - **Hugging Face Profile (7 Static Spaces):** [huggingface.co/Moni73](https://huggingface.co/Moni73)
-- **Open Hugging Face Dataset:** [Moni73/polymarket-whale-uma-perps-snapshot](https://huggingface.co/datasets/Moni73/polymarket-whale-uma-perps-snapshot) (Polymarket whales, UMA Oracle disputes, 89 Perps funding & Kalshi spreads · updated `2026-12-27` · `66` downloads)
+- **Open Hugging Face Dataset:** [Moni73/polymarket-whale-uma-perps-snapshot](https://huggingface.co/datasets/Moni73/polymarket-whale-uma-perps-snapshot) + [`Moni73/solana-rug-safety-and-defi-funding-snapshot`](https://huggingface.co/datasets/Moni73/solana-rug-safety-and-defi-funding-snapshot) (Polymarket whales, UMA Oracle disputes, 89 Perps funding & Kalshi spreads · updated `2026-12-27` · `66` downloads)
 - **Ecosystem Hub & Syndication Index:** [monis.dpdns.org](https://monis.dpdns.org/)
-- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`66/66 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`3,189+`** weekly npm downloads across 4 packages (`@moni73/sharp-poly-cli@1.4.1`, `@moni73/defi-agent-tools@1.3.0`, `@moni73/solana-rug-swap-mcp@1.0.1`, `@moni73/swap-widget@1.1.0`)
+- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`67/67 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`3,189+`** weekly npm downloads across 4 packages (`@moni73/sharp-poly-cli@1.4.1`, `@moni73/defi-agent-tools@1.3.0`, `@moni73/solana-rug-swap-mcp@1.0.1`, `@moni73/swap-widget@1.1.0`)
 
 | Service | Focus | Web / 6 GitHub Pages Playgrounds / 7 HF Spaces | Source |
 | --- | --- | --- | --- |
