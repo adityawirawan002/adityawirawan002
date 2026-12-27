@@ -26,7 +26,7 @@ Pre-trade Solana SPL/Token-2022 safety scanner covering **50 verified Solana tok
 
 ### 3. AgentRoute — 59-Chain Swap & 40 Live Bridge Corridors
 Zero-dependency embeddable `<agentroute-swap>` Web Component and CLI comparing 10 liquidity & bridge rails across **59 chains** and **40 verified `/bridge/<from>-to-<to>` corridors** (incl. [`/bridge/base-to-polygon`](https://route.monis.dpdns.org/bridge/base-to-polygon) & [`/bridge/solana-to-base`](https://route.monis.dpdns.org/bridge/solana-to-base); Relay.link, deBridge DLN, Across, LI.FI, Mayan Swift, CoW Swap MEV intents, KyberSwap, ParaSwap, 0x, Jupiter; **20–40 bps** protocol-native fee).
-- **CLI / Web Component (`v1.0.0`):** `npx @moni73/swap-widget@1.0.0` · [adityawirawan002/cross-chain-swap-widget](https://github.com/adityawirawan002/cross-chain-swap-widget)
+- **CLI / Web Component (`v1.0.0`):** `npx @moni73/swap-widget@1.1.0` · [adityawirawan002/cross-chain-swap-widget](https://github.com/adityawirawan002/cross-chain-swap-widget)
 - **Official MCP Registry (`v2.3.1`):** `io.github.adityawirawan002/agentroute` — root `POST /` & `POST /mcp` at `https://route.monis.dpdns.org/mcp` (8 live tools)
 - **Live Web & Feeds:** [route.monis.dpdns.org](https://route.monis.dpdns.org) · [`/bridge/base-to-polygon`](https://route.monis.dpdns.org/bridge/base-to-polygon) · [`/feed.xml`](https://route.monis.dpdns.org/feed.xml) · [`/feed.json`](https://route.monis.dpdns.org/feed.json) · [Pages Demo](https://adityawirawan002.github.io/cross-chain-swap-widget/) · [HF Space](https://huggingface.co/spaces/Moni73/agentroute-crosschain-swap)
 
@@ -77,7 +77,7 @@ npx @moni73/sharp-poly-cli@1.4.1 perps --symbol OPENAI-USD
 npx @moni73/solana-rug-swap-mcp@1.0.1
 
 # 59-chain cross-chain swap & 40-corridor bridge CLI / Web Component (v1.0.0)
-npx @moni73/swap-widget@1.0.0
+npx @moni73/swap-widget@1.1.0
 ```
 
 ---
@@ -87,7 +87,7 @@ npx @moni73/swap-widget@1.0.0
 - **Hugging Face Profile (7 Static Spaces):** [huggingface.co/Moni73](https://huggingface.co/Moni73)
 - **Open Hugging Face Dataset:** [Moni73/polymarket-whale-uma-perps-snapshot](https://huggingface.co/datasets/Moni73/polymarket-whale-uma-perps-snapshot) (Polymarket whales, UMA Oracle disputes, 89 Perps funding & Kalshi spreads · updated `2026-12-27` · `66` downloads)
 - **Ecosystem Hub & Syndication Index:** [monis.dpdns.org](https://monis.dpdns.org/)
-- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`66/66 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`3,189+`** weekly npm downloads across 4 packages (`@moni73/sharp-poly-cli@1.4.1`, `@moni73/defi-agent-tools@1.3.0`, `@moni73/solana-rug-swap-mcp@1.0.1`, `@moni73/swap-widget@1.0.0`)
+- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`66/66 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`3,189+`** weekly npm downloads across 4 packages (`@moni73/sharp-poly-cli@1.4.1`, `@moni73/defi-agent-tools@1.3.0`, `@moni73/solana-rug-swap-mcp@1.0.1`, `@moni73/swap-widget@1.1.0`)
 
 | Service | Focus | Web / 6 GitHub Pages Playgrounds / 7 HF Spaces | Source |
 | --- | --- | --- | --- |
