@@ -1,6 +1,6 @@
 # Aditya Wirawan (`@adityawirawan002`)
 
-Building **zero-dependency, non-custodial DeFi, Prediction Market & AI-Agent developer infrastructure** — **10 Cloudflare Workers**, **4 npm packages (`4,247` weekly downloads)**, **8 Root JSON-RPC 2.0 MCP Servers (54 live tools)** — all **8 live servers** indexed in the Official MCP Registry (**9 active registry entries**), **12 live RSS 2.0 & JSON Feed 1.1 syndication feeds (380 live items)**, TypeScript & Python AI-agent toolpacks (**15 live tools**, incl. AutoGen adapter), embeddable Web Components, real-time quant radars, **6 GitHub Pages Interactive Playgrounds**, **7 Hugging Face Static Spaces + 2 live Open Datasets (`259` downloads)**, browser extensions, and **55/55 Open VSX IDE extensions (`25,020+` downloads)** — verified across **268/268 sitemap URLs** (**100%** canonical + OG/Twitter Card parity) and **`67/67 OK`** automated checks.
+Building **zero-dependency, non-custodial DeFi, Prediction Market & AI-Agent developer infrastructure** — **10 Cloudflare Workers**, **11 live npm packages (`5,339+` weekly downloads; `4` scoped `@moni73/*` + `7` standalone MCP bridges)**, **8 Root JSON-RPC 2.0 MCP Servers (54 live tools)** + **15-tool stdio MCP server** — **10 active servers** in the Official MCP Registry (incl. `io.github.adityawirawan002/defi-agent-tools@1.4.0`), **12 live RSS 2.0 & JSON Feed 1.1 syndication feeds (380 live items)**, TypeScript & Python AI-agent toolpacks (**15 live tools**, incl. AutoGen adapter), embeddable Web Components, real-time quant radars, **6 GitHub Pages Interactive Playgrounds**, **7 Hugging Face Static Spaces + 2 live Open Datasets (`259` downloads)**, browser extensions, and **55/55 Open VSX IDE extensions (`25,020+` downloads)** — verified across **268/268 sitemap URLs** (**100%** canonical + OG/Twitter Card parity) and **`67/67 OK`** automated checks.
 
 Zero custody · Zero KYC · Open Source (MIT).
 
@@ -32,8 +32,8 @@ Zero-dependency embeddable `<agentroute-swap>` Web Component and CLI comparing 1
 
 ### 4. AI-Agent Toolpacks & Skills (`defi-agent-tools` & `defi-agent-skills`)
 Zero-dependency TypeScript/ESM and Python toolpacks plus 4 drop-in `SKILL.md` agent instruction packs wrapping **Polymarket CLOB V2**, **89 Polymarket Perps**, **8-venue perp funding arb**, **Polymarket vs Kalshi arbitrage**, **Solana Rug-Shield + Jupiter Ultra V2**, **59-chain AgentRoute swaps & bridges**, and **12 live RSS 2.0 & JSON Feed 1.1 syndication feeds**.
-- **TypeScript / ESM SDK (`@moni73/defi-agent-tools@1.3.1`):** `npm i @moni73/defi-agent-tools` (**15 live tools** for Vercel AI SDK, OpenAI, Anthropic, LangChain.js) — [npm](https://www.npmjs.com/package/@moni73/defi-agent-tools) · [GitHub](https://github.com/adityawirawan002/defi-agent-tools) · [15-Tool Live Feeds Playground](https://adityawirawan002.github.io/defi-agent-tools/) · [HF Space](https://huggingface.co/spaces/Moni73/defi-agent-tools-playground)
-- **Python SDK (`defi-agent-tools-py@0.4.1`):** [adityawirawan002/defi-agent-tools-py](https://github.com/adityawirawan002/defi-agent-tools-py) — **15 live stdlib typed tools** + **AutoGen adapter** alongside OpenAI Agents SDK, LangChain, CrewAI & Anthropic Claude (`pip install git+https://github.com/adityawirawan002/defi-agent-tools-py.git`)
+- **TypeScript / ESM SDK & 15-Tool Stdio MCP (`@moni73/defi-agent-tools@1.4.0`):** `npx -y @moni73/defi-agent-tools` · `npm i @moni73/defi-agent-tools@1.4.0` (**15 live tools** for Claude Desktop, Cursor, Codex, Vercel AI SDK, OpenAI, Anthropic & LangChain.js; Official MCP Registry #10 `io.github.adityawirawan002/defi-agent-tools@1.4.0`) — [npm](https://www.npmjs.com/package/@moni73/defi-agent-tools) · [GitHub](https://github.com/adityawirawan002/defi-agent-tools) · [15-Tool Live Feeds Playground](https://adityawirawan002.github.io/defi-agent-tools/) · [HF Space](https://huggingface.co/spaces/Moni73/defi-agent-tools-playground)
+- **Python SDK & Stdio MCP (`defi-agent-tools-py@0.5.0`, Release `v0.5.0`):** [adityawirawan002/defi-agent-tools-py](https://github.com/adityawirawan002/defi-agent-tools-py) — **15 live stdlib typed tools** + built-in stdio MCP server (`python3 -m defi_agent_tools.mcp`) + **AutoGen adapter** alongside OpenAI Agents SDK, LangChain, CrewAI & Anthropic Claude (`pip install git+https://github.com/adityawirawan002/defi-agent-tools-py.git@v0.5.0`)
 - **DeFi Agent Skills (`SKILL.md`):** [adityawirawan002/defi-agent-skills](https://github.com/adityawirawan002/defi-agent-skills) — 4 drop-in skills (`polymarket-clob-v2`, `polymarket-perps-funding`, `cross-chain-agentroute`, `solana-rug-swap`) for Claude Code, Codex, Cursor & OpenClaw
 
 ### 5. Quant Radars & Zero-Server Bots
@@ -44,9 +44,9 @@ Zero-dependency TypeScript/ESM and Python toolpacks plus 4 drop-in `SKILL.md` ag
 
 ---
 
-## 8 Root JSON-RPC 2.0 MCP Servers (54 Live Tools)
+## 10 Active Official MCP Registry Servers (8 Root HTTP Servers · 54 Live Tools + 15-Tool Stdio MCP)
 
-All 8 servers accept keyless Streamable HTTP JSON-RPC 2.0 on **both `POST /` (root)** and **`POST /mcp`** (`HEAD /mcp` returns `200 OK`):
+All 8 remote servers accept keyless Streamable HTTP JSON-RPC 2.0 on **both `POST /` (root)** and **`POST /mcp`** (`HEAD /mcp` returns `200 OK`), complemented by the unified 15-tool `io.github.adityawirawan002/defi-agent-tools@1.4.0` stdio MCP server:
 
 | MCP Server / Registry ID | Root `POST /` & `/mcp` Endpoint | Live Tools & Focus | Syndication Feed |
 | --- | --- | --- | --- |
@@ -58,17 +58,20 @@ All 8 servers accept keyless Streamable HTTP JSON-RPC 2.0 on **both `POST /` (ro
 | `io.github.adityawirawan002/loopguard` | `https://yield.monis.dpdns.org/mcp` | **3 tools** — Pendle v2 PT × Morpho Blue leveraged loops | [`/feed.xml`](https://yield.monis.dpdns.org/feed.xml) · [`/feed.json`](https://yield.monis.dpdns.org/feed.json) |
 | `io.github.adityawirawan002/solquant-402` (`v1.2.0`) | `https://x402.monis.dpdns.org/mcp` | **12 tools** — Solana quant alpha, token analytics & x402 API | [x402.monis.dpdns.org](https://x402.monis.dpdns.org/) |
 | `io.github.adityawirawan002/moni-watch` (`v2.6.0`) | `https://monitor.monis.dpdns.org/mcp` | **9 tools** — Live MCP server uptime, latency & registry telemetry | [monitor.monis.dpdns.org](https://monitor.monis.dpdns.org/) |
+| `io.github.adityawirawan002/defi-agent-tools` (`v1.4.0`) | `npx -y @moni73/defi-agent-tools` (stdio) | **15 tools** — Unified Polymarket, Perps, Funding, CrossArb, Solana Rug-Shield & 59-Chain AgentRoute MCP | [Playground](https://adityawirawan002.github.io/defi-agent-tools/) · [npm](https://www.npmjs.com/package/@moni73/defi-agent-tools) |
 
 ---
 
 ## Quick Start (Zero Install)
 
 ```bash
-# TypeScript / ESM 15-tool DeFi, Polymarket Perps & Live Feeds AI-Agent SDK (v1.3.1)
-npm i @moni73/defi-agent-tools
+# 1-Command 15-Tool DeFi & Prediction Market Stdio MCP Server (v1.4.0 — Official MCP Registry #10)
+npx -y @moni73/defi-agent-tools
+npm i @moni73/defi-agent-tools@1.4.0
 
-# Python 15-tool stdlib AI-Agent Toolpack (v0.4.1 — OpenAI, LangChain, CrewAI, AutoGen, Claude)
-pip install git+https://github.com/adityawirawan002/defi-agent-tools-py.git
+# Python 15-Tool Stdlib AI-Agent Toolpack & Stdio MCP (v0.5.0 — OpenAI, LangChain, CrewAI, AutoGen, Claude)
+pip install git+https://github.com/adityawirawan002/defi-agent-tools-py.git@v0.5.0
+python3 -m defi_agent_tools.mcp
 
 # Polymarket CLOB V2 & 89-market Perps CLI / MCP (v1.4.2)
 npx @moni73/sharp-poly-cli@1.4.2 perps --symbol OPENAI-USD
@@ -87,12 +90,12 @@ npx @moni73/swap-widget@1.1.0
 - **Hugging Face Profile (7 Static Spaces):** [huggingface.co/Moni73](https://huggingface.co/Moni73)
 - **Open Hugging Face Datasets (2 live · `259` downloads):** [Moni73/polymarket-whale-uma-perps-snapshot](https://huggingface.co/datasets/Moni73/polymarket-whale-uma-perps-snapshot) (`196` downloads — Polymarket whales, UMA Oracle disputes, 89 Perps funding & Kalshi spreads) · [Moni73/solana-rug-safety-and-defi-funding-snapshot](https://huggingface.co/datasets/Moni73/solana-rug-safety-and-defi-funding-snapshot) (`63` downloads — Solana Top-50 Rug-Shield, 8-venue perp funding & Pendle × Morpho yields · updated `2026-12-28`)
 - **Ecosystem Hub & Syndication Index:** [monis.dpdns.org](https://monis.dpdns.org/)
-- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`67/67 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`4,247`** weekly npm downloads across 4 packages (`@moni73/sharp-poly-cli@1.4.2`, `@moni73/defi-agent-tools@1.3.1`, `@moni73/solana-rug-swap-mcp@1.0.2`, `@moni73/swap-widget@1.1.0`)
+- **Live Verification & SEO Parity:** **10** Cloudflare Workers · **268/268** sitemap URLs (**100%** canonical + OG/Twitter Card parity) · **`67/67 OK`** automated verifier (**8** Root MCP servers / **54** live tools · **12** RSS 2.0 + JSON Feed 1.1 feeds / **380** live items) · **`5,339+`** weekly npm downloads across **11 live npm packages** (`4` scoped `@moni73/*`: `@moni73/sharp-poly-cli@1.4.2`, `@moni73/defi-agent-tools@1.4.0`, `@moni73/solana-rug-swap-mcp@1.0.2`, `@moni73/swap-widget@1.1.0` + `7` standalone MCP bridges) · **10** active Official MCP Registry servers (`io.github.adityawirawan002/defi-agent-tools@1.4.0`)
 
 | Service | Focus | Web / 6 GitHub Pages Playgrounds / 7 HF Spaces | Source |
 | --- | --- | --- | --- |
 | **Sharp v2.4.0 & CLOB V2 Starter** | Polymarket whales, 89 Perps (`/perps`), Copy Whales, UMA disputes & EIP-712 starter | [Sharp Terminal](https://sharp.monis.dpdns.org/) · [`/perps`](https://sharp.monis.dpdns.org/perps) · [`/copy-whales`](https://sharp.monis.dpdns.org/copy-whales) · [`/uma-disputes`](https://sharp.monis.dpdns.org/uma-disputes) · [CLOB V2 Playground](https://adityawirawan002.github.io/polymarket-clob-v2-starter/) · [Pages Terminal](https://adityawirawan002.github.io/sharp-poly-cli/) · [Copy Bot Pages](https://adityawirawan002.github.io/polymarket-copy-trading-bot/) · [Whale HF Space](https://huggingface.co/spaces/Moni73/polymarket-whale-radar) · [CLOB V2 HF Space](https://huggingface.co/spaces/Moni73/polymarket-clob-v2-playground) | [polymarket-clob-v2-starter](https://github.com/adityawirawan002/polymarket-clob-v2-starter) · [sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli) · [copy-bot](https://github.com/adityawirawan002/polymarket-copy-trading-bot) · [whale-alert-bot](https://github.com/adityawirawan002/polymarket-whale-alert-bot) |
-| **DeFi Agent Toolpacks (`v1.3.1` / `v0.4.1`)** | 15 live TS & Python stdlib tools (+ AutoGen adapter) + 4 `SKILL.md` packs | [15-Tool Live Feeds Playground](https://adityawirawan002.github.io/defi-agent-tools/) · [HF Space](https://huggingface.co/spaces/Moni73/defi-agent-tools-playground) · [npm](https://www.npmjs.com/package/@moni73/defi-agent-tools) | [defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools) · [defi-agent-tools-py](https://github.com/adityawirawan002/defi-agent-tools-py) · [defi-agent-skills](https://github.com/adityawirawan002/defi-agent-skills) |
+| **DeFi Agent Toolpacks (`v1.4.0` / `v0.5.0`)** | 15 live TS & Python stdlib tools + Stdio MCP (`npx -y @moni73/defi-agent-tools` · `python3 -m defi_agent_tools.mcp`) + AutoGen adapter + 4 `SKILL.md` packs | [15-Tool Live Feeds Playground](https://adityawirawan002.github.io/defi-agent-tools/) · [HF Space](https://huggingface.co/spaces/Moni73/defi-agent-tools-playground) · [npm](https://www.npmjs.com/package/@moni73/defi-agent-tools) | [defi-agent-tools](https://github.com/adityawirawan002/defi-agent-tools) · [defi-agent-tools-py](https://github.com/adityawirawan002/defi-agent-tools-py) · [defi-agent-skills](https://github.com/adityawirawan002/defi-agent-skills) |
 | **MoniSwap Top-50 & Rug Monitor** | 50 verified Solana tokens, SPL/Token-2022 rug-check, Jupiter Ultra V2, Discord/TG bot & MV3 extension | [Web](https://swap.monis.dpdns.org) · [Pages Scanner](https://adityawirawan002.github.io/solana-rug-swap-mcp/) · [HF Space](https://huggingface.co/spaces/Moni73/solana-rug-shield-swap) | [solana-token-rug-monitor](https://github.com/adityawirawan002/solana-token-rug-monitor) · [solana-rug-swap-mcp](https://github.com/adityawirawan002/solana-rug-swap-mcp) · [solana-rug-shield-extension](https://github.com/adityawirawan002/solana-rug-shield-extension) |
 | **AgentRoute (59 Chains / 40 Corridors)** | 59-chain bridge, 40 `/bridge/<from>-to-<to>` corridors, CoW MEV intent & multi-DEX API | [Web](https://route.monis.dpdns.org) · [Base → Polygon](https://route.monis.dpdns.org/bridge/base-to-polygon) · [Pages Demo](https://adityawirawan002.github.io/cross-chain-swap-widget/) · [HF Space](https://huggingface.co/spaces/Moni73/agentroute-crosschain-swap) | [cross-chain-swap-widget](https://github.com/adityawirawan002/cross-chain-swap-widget) |
 | **CrossArb (10 Verticals)** | Polymarket vs Kalshi (+ Limitless Base) live arbitrage & 10 `/compare/<slug>` pages | [Poly vs Kalshi Arb](https://arb.monis.dpdns.org/polymarket-vs-kalshi-arbitrage) · [HF Space](https://huggingface.co/spaces/Moni73/polymarket-kalshi-arb-scanner) | [crossarb](https://github.com/adityawirawan002/crossarb) · [monis.dpdns.org](https://monis.dpdns.org) |
